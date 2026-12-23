@@ -22,15 +22,19 @@
 ## `$ whoami`
 
 ```yaml
-nombre:      Dionnys Bonalde
-ubicación:   Santiago, Chile 🇨🇱 · venezolano de origen 🇻🇪
-rol:         Ingeniero de Software · Full-Stack · Automatización
-experiencia: 16+ años en software, automatización e infraestructura TI (desde 2010)
-foco:        SaaS multi-tenant · agentes IA · integraciones · seguridad cloud
-café:        De especialidad, negro, sin azúcar — no negociable ☕
+nombre:       Dionnys Bonalde
+rol:          Ingeniero de Software · Full-Stack · Automatización
+experiencia:  16+ años construyendo software, automatización e infraestructura TI (desde 2010)
+especialidades:
+  - Arquitectura SaaS multi-tenant (MongoDB · PostgreSQL)
+  - Agentes IA e integración multi-LLM (OpenAI · Ollama · RAG)
+  - Automatización de procesos e integración de APIs
+  - Seguridad cloud y hardening (mTLS · WAF · CI/CD · DMARC/SPF/DKIM)
+  - Full-stack: TypeScript · Node.js · Python · FastAPI · Go · .NET
+café:         De especialidad, negro, sin azúcar — no negociable ☕
 ```
 
-Ayudo a empresas latinoamericanas a **convertir trabajo repetitivo en sistemas confiables**: automatizo procesos, integro APIs y construyo plataformas multi-tenant que escalan sin perder el sueño (ni el uptime).
+Ayudo a empresas a **convertir trabajo repetitivo en sistemas confiables**: diseño plataformas multi-tenant, automatizo procesos, integro APIs y aplico seguridad desde el diseño — con foco en resultados medibles y uptime real.
 
 ---
 
@@ -39,7 +43,7 @@ Ayudo a empresas latinoamericanas a **convertir trabajo repetitivo en sistemas c
 ## `$ git log --oneline --proyectos-actuales`
 
 ```
-🚀  feat(saas):   Cumplimiento laboral para PYMEs chilenas
+🚀  feat(saas):   Cumplimiento laboral para PYMEs
                   Aislamiento por tenant con MongoDB · TypeScript + Zod · APIs de terceros
 
 🤖  feat(agent): Agente IA para WhatsApp
@@ -107,7 +111,7 @@ Ayudo a empresas latinoamericanas a **convertir trabajo repetitivo en sistemas c
 
 ```
 drwxr-xr-x  gaming/       → estrategia, simulación, survival horror
-drwxr-xr-x  ciclismo/     → rutas urbanas y de montaña en Santiago
+drwxr-xr-x  ciclismo/     → rutas urbanas y de montaña
 drwxr-xr-x  cafe/         → especialidad, V60, AeroPress
 drwxr-xr-x  electronica/  → Arduino, ESP32, sensores, IoT y domótica
 drwxr-xr-x  ia/           → LLMs, agentes, RAG y fine-tuning local
