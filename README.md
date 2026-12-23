@@ -89,10 +89,12 @@ Ingeniería de software en producción: **arquitecturas SaaS multi-tenant, agent
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 </div>
 
-*También trabajo con: Go, Svelte/Next.js, MariaDB, Azure y electrónica con microcontroladores.*
+*También trabajo con: Go, Svelte/Next.js, MariaDB y electrónica con microcontroladores.*
 
 ---
 
