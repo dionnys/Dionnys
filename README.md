@@ -9,7 +9,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dionnys-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dionnys)
 [![GitHub](https://img.shields.io/badge/GitHub-dionnys-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dionnys)
 [![Twitch](https://img.shields.io/badge/Twitch-bonalplay-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://twitch.tv/bonalplay)
-[![Consultoría](https://img.shields.io/badge/consultoría-abierta-2EA043?style=flat-square)](https://linkedin.com/in/dionnys)
 
 <a href="#whoami">whoami</a> · <a href="#stack">stack</a> · <a href="#trabajo">trabajo</a> · <a href="#open-source">open source</a> · <a href="#contacto">contacto</a>
 
@@ -31,10 +30,9 @@ especialidades:
   - Automatización de procesos e integración de APIs
   - Seguridad cloud y hardening (mTLS · WAF · CI/CD · DMARC/SPF/DKIM)
   - Full-stack: TypeScript · Node.js · Python · FastAPI · Go · .NET
-café:         De especialidad, negro, sin azúcar — no negociable ☕
 ```
 
-Ayudo a empresas a **convertir trabajo repetitivo en sistemas confiables**: diseño plataformas multi-tenant, automatizo procesos, integro APIs y aplico seguridad desde el diseño — con foco en resultados medibles y uptime real.
+**Ingeniería de software en producción:** arquitecturas SaaS multi-tenant, agentes IA, automatización de procesos e integración de APIs — con seguridad desde el diseño, observabilidad, CI/CD y foco en uptime.
 
 ---
 
