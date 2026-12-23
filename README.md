@@ -4,57 +4,59 @@
 
 **Ingeniero de Software · Full-Stack · Automatización**
 
-> Construyo software que resuelve problemas reales — y que no se cae a las 3 AM. ☕
+SaaS multi-tenant · Agentes IA · Integraciones · Seguridad cloud
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dionnys-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dionnys)
 [![GitHub](https://img.shields.io/badge/GitHub-dionnys-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dionnys)
-[![Twitch](https://img.shields.io/badge/Twitch-bonalplay-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://twitch.tv/bonalplay)
 
-<a href="#whoami">whoami</a> · <a href="#stack">stack</a> · <a href="#trabajo">trabajo</a> · <a href="#open-source">open source</a> · <a href="#contacto">contacto</a>
+<a href="#perfil">perfil</a> · <a href="#proyectos">proyectos</a> · <a href="#stack">stack</a> · <a href="#practicas">prácticas</a> · <a href="#open-source">open source</a>
 
 </div>
 
 ---
 
-<a id="whoami"></a>
+<a id="perfil"></a>
 
 ## `$ whoami`
 
 ```yaml
 nombre:       Dionnys Bonalde
 rol:          Ingeniero de Software · Full-Stack · Automatización
-experiencia:  16+ años construyendo software, automatización e infraestructura TI (desde 2010)
-especialidades:
-  - Arquitectura SaaS multi-tenant (MongoDB · PostgreSQL)
-  - Agentes IA e integración multi-LLM (OpenAI · Ollama · RAG)
-  - Automatización de procesos e integración de APIs
-  - Seguridad cloud y hardening (mTLS · WAF · CI/CD · DMARC/SPF/DKIM)
-  - Full-stack: TypeScript · Node.js · Python · FastAPI · Go · .NET
+experiencia:  16+ años en software, automatización e infraestructura TI (desde 2010)
+foco:         SaaS multi-tenant · agentes IA · integraciones · seguridad cloud
 ```
 
-**Ingeniería de software en producción:** arquitecturas SaaS multi-tenant, agentes IA, automatización de procesos e integración de APIs — con seguridad desde el diseño, observabilidad, CI/CD y foco en uptime.
+Ingeniería de software en producción: **arquitecturas SaaS multi-tenant, agentes IA, automatización de procesos e integración de APIs** — con seguridad desde el diseño, observabilidad, CI/CD y foco en uptime.
+
+### Especialidades
+
+- **Arquitectura SaaS multi-tenant** — aislamiento por tenant, MongoDB y PostgreSQL.
+- **Agentes IA** — integración multi-LLM (OpenAI · Ollama), RAG y monitoreo.
+- **Automatización e integraciones** — APIs de terceros, OAuth, webhooks y procesos end-to-end.
+- **Seguridad cloud** — hardening, mTLS, WAF, DMARC/SPF/DKIM y seguridad en CI/CD.
+- **Desarrollo full-stack** — TypeScript · Node.js · Python · FastAPI · Go · .NET.
 
 ---
 
-<a id="trabajo"></a>
+<a id="proyectos"></a>
 
-## `$ git log --oneline --proyectos-actuales`
+## `$ git log --oneline --proyectos`
 
 ```
 🚀  feat(saas):   Cumplimiento laboral para PYMEs
                   Aislamiento por tenant con MongoDB · TypeScript + Zod · APIs de terceros
 
-🤖  feat(agent): Agente IA para WhatsApp
+🤖  feat(agent):  Agente IA para WhatsApp
                   FastAPI + Node.js · OpenAI + Ollama local · enrutamiento multi-LLM · monitoreo
 
-🎮  feat(bot):   boostbot — bot multi-tenant de Twitch
+🎮  feat(bot):    boostbot — bot multi-tenant de Twitch
                   100+ streamers activos · widgets Socket.IO · OAuth · AWS
 
-🛡️  feat(sec):   Hardening de infraestructura cloud
+🛡️  feat(sec):    Hardening de infraestructura cloud
                   mTLS · DMARC/SPF/DKIM · Cloudflare WAF · seguridad en CI/CD
 ```
 
-*Proyectos en producción. Código privado; demo y arquitectura disponibles bajo solicitud.*
+*Proyectos en producción. Código privado; arquitectura y demos técnicas disponibles bajo solicitud.*
 
 ---
 
@@ -92,7 +94,18 @@ especialidades:
 
 *También trabajo con: Go, Svelte/Next.js, MariaDB, Azure y electrónica con microcontroladores.*
 
-**Prácticas:** arquitectura multi-tenant · observabilidad · CI/CD · validación con Zod · seguridad por diseño.
+---
+
+<a id="practicas"></a>
+
+## `$ cat practices`
+
+- **Arquitectura multi-tenant** — aislamiento de datos por tenant en MongoDB y PostgreSQL.
+- **Seguridad por diseño** — mTLS, Cloudflare WAF, hardening de infraestructura y DMARC/SPF/DKIM.
+- **Observabilidad** — métricas, logs y monitoreo de servicios en producción.
+- **CI/CD** — despliegues automatizados y controles de seguridad en el pipeline.
+- **Validación y calidad** — TypeScript tipado y validación de esquemas con Zod.
+- **Integración de APIs** — OAuth, webhooks, servicios de terceros y enrutamiento multi-LLM.
 
 ---
 
@@ -100,30 +113,18 @@ especialidades:
 
 ## `$ ls ~/open-source`
 
+- **[lambda-sftp-to-s3](https://github.com/dionnys/lambda-sftp-to-s3)** `JavaScript` — AWS Lambda que descarga archivos desde un servidor SFTP y los transfiere a un bucket S3.
+- **[obs-legacy-plugin-migrator](https://github.com/dionnys/obs-legacy-plugin-migrator)** `PowerShell` — detecta plugins legados en OBS Studio 33+ y los migra a la estructura de carpetas actual.
+- **[AcoustIDPlugin](https://github.com/dionnys/AcoustIDPlugin)** `C` — identifica canciones por fingerprint de audio y escribe tags ID3v2 en MP3.
 
-*Más código en [github.com/dionnys](https://github.com/dionnys).*
-
----
-
-## `$ ls -la /intereses`
-
-```
-drwxr-xr-x  gaming/       → estrategia, simulación, survival horror
-drwxr-xr-x  ciclismo/     → rutas urbanas y de montaña
-drwxr-xr-x  cafe/         → especialidad, V60, AeroPress
-drwxr-xr-x  electronica/  → Arduino, ESP32, sensores, IoT y domótica
-drwxr-xr-x  ia/           → LLMs, agentes, RAG y fine-tuning local
-```
+*Más repositorios en [github.com/dionnys](https://github.com/dionnys?tab=repositories).*
 
 ---
-
-<a id="contacto"></a>
 
 <div align="center">
 
-```
-"Automatiza todo lo que puedas. Incluido tu café." ☕⚙️
-```
+**Ingeniería de Software · Full-Stack · Automatización**
 
+[LinkedIn](https://linkedin.com/in/dionnys) · [GitHub](https://github.com/dionnys)
 
 </div>
